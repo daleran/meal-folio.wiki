@@ -1,4 +1,3 @@
-# Development Plan
 _The tech and methods to make it possible._
 
 Product Owner: Anna | Technical Lead: Sean | Chief Princess Officer (CPO): Adelaide | VP of Cuteness: Bernadette
