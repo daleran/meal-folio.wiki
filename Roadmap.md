@@ -13,12 +13,15 @@ _Automated shopping list_
 
 ## Phase 2: 4 to 31 August 2019 (v0.7-v0.10)
 Phase two will focus on DevOps and deploying the system for testing.
+### Themes and Epics
 
 ## Phase 3: 1 September to 5 October (v0.11-v0.15)
 Phase three's major focus is adding usability features and improving the user experience.
+### Themes and Epics
 _Sharing_
 * Share recipes with other users
 * Share a shopping list with other users
+
 _Importing_
 * Automatically sort ingredients by type
 * Measuring conversion
