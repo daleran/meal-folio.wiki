@@ -8,5 +8,5 @@ _An online modifiable recipe repository and automated shopping list._
 4. [Technology Stack](https://github.com/daleran/meal-folio/wiki/Technology-Stack)
 
 ## Status
-* Phase: __1__ 2 3
+* Phase: __1__ 
 * Sprint: __1__ v0.1
