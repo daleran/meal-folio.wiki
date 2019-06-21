@@ -2,9 +2,9 @@
 The first phase will center around building a local working prototype that demonstrates core functionality. 
 ### Themes and Epics
 _Central storage of recipes_
-* Add a recipe
+* Add and modify a recipe
 * Tag a recipe
-* Search for a recipe
+* Search and filter recipes
 
 _Automated shopping list_
 * Add recipes to the meal plan
@@ -14,6 +14,20 @@ _Automated shopping list_
 ## Phase 2: 4 to 31 August 2019 (v0.7-v0.10)
 Phase two will focus on DevOps and deploying the system for testing.
 ### Themes and Epics
+_Deploy_
+* Move app to AWS
+* Configure with a custom domain name
+
+_DevOps_
+* Build server or pipeline
+* Continuous Integration
+* Automated Testing
+
+_Authentication_
+* Create an account
+* Log in
+* Recover and change password
+* Delete an account
 
 ## Phase 3: 1 September to 5 October (v0.11-v0.15)
 Phase three's major focus is adding usability features and improving the user experience.
@@ -26,3 +40,6 @@ _Importing_
 * Automatically sort ingredients by type
 * Measuring conversion
 * Automatically format a recipe from a copy and paste
+
+_Style_
+* Finalize look and feel of the app
