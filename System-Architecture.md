@@ -1,5 +1,8 @@
 ## Architecture
 
+|               |               |
+| ------------- | ------------- |
+
 | :page_with_curl: HTML/CSS/JS |:arrow_right: | :computer: Node.JS | :arrow_right: | :books: MongoDB |
 
 :arrow_up_down: 
