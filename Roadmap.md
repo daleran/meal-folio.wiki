@@ -1,6 +1,25 @@
 ## Phase 1: 23 June to 3 August 2019 (v0.1-v0.6)
-Phase 1 centers on .
+The first phase will center around building a local working prototype that demonstrates core functionality. 
+### Themes and Epics
+_Central storage of recipes_
+* Add a recipe
+* Tag a recipe
+* Search for a recipe
+
+_Automated shopping list_
+* Add recipes to the meal plan
+* Add ingredients from a recipe to the shopping list
+* Sort ingredients into built in categories
 
 ## Phase 2: 4 to 31 August 2019 (v0.7-v0.10)
+Phase two will focus on DevOps and deploying the system for testing.
 
 ## Phase 3: 1 September to 5 October (v0.11-v0.15)
+Phase three's major focus is adding usability features and improving the user experience.
+_Sharing_
+* Share recipes with other users
+* Share a shopping list with other users
+_Importing_
+* Automatically sort ingredients by type
+* Measuring conversion
+* Automatically format a recipe from a copy and paste
