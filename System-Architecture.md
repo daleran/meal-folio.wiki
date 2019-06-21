@@ -1,7 +1,9 @@
 ## Architecture
 
 :page_with_curl: HTML/CSS/JS :arrow_right: API 	:computer: Node.JS :arrow_right: Mongoose :books: MongoDB
+
 :arrow_up_down:
+
 :closed_book: IndexDB
 
 
