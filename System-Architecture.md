@@ -3,8 +3,8 @@
 |               |               |               |
 | ------------- | ------------- | ------------- |
 | :page_with_curl: HTML/CSS/JS | :arrow_right: :computer: Node.JS | :arrow_right: :books: MongoDB |
-| :arrow_up_down: | | |
-| :closed_book: IndexDB | | |
+| :arrow_up_down: | :arrow_up_down: | |
+| :closed_book: IndexDB | :heavy_check_mark: AWS Cognito | |
 
 ## Technologies
 ### Client Side
