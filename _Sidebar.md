@@ -1,4 +1,4 @@
-# Mealfolio
+# [Mealfolio](https://github.com/daleran/meal-folio/wiki)
 _An online modifiable recipe repository and automated shopping list._
 
 ## Table of Contents
