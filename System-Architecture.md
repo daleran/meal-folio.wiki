@@ -1,17 +1,25 @@
-## Client Side
-* __Framework:__ Vue.JS
+## Architecture
 
-## Server Side
+:page_with_curl: HTML/CSS/JS :arrow_right: API 	:computer: Node.JS :arrow_right: Mongoose :books: MongoDB
+:arrow_up_down:
+:closed_book: IndexDB
+
+
+## Technologies
+### Client Side
+* __CSS Preprocessor__: Sass
+
+### Server Side
 * __Runtime:__ Node.JS
 * __Framework:__ Express.JS
-* __Authorization:__ 
+* __Authorization:__ AWS Cognito
 * __Database:__ MongoDB
 * __ORM:__ mongoose.js
 * __Reverse Proxy:__ Nginx
 
-## Build Tools 
+### Build Tools 
 * __Project Management:__ GitHub
 * __SCM:__ Git@GitHub
 * __Hosting:__ AWS
 * __Build Server:__
-* __Test Framework__:
+* __Test Framework:__
