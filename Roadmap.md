@@ -11,7 +11,7 @@ _Automated shopping list_
 * Add ingredients from a recipe to the shopping list
 * Sort ingredients into built in categories
 
-## Phase 2: 4 to 31 August 2019 (v0.7-v0.10)
+## Phase 2: 4 to 31 August 2019 (v0.7-v.10)
 Phase two will focus on DevOps and deploying the system for testing.
 ### Themes and Epics
 _Deploy_
@@ -29,12 +29,13 @@ _Authentication_
 * Recover and change password
 * Delete an account
 
-## Phase 3: 1 September to 5 October (v0.11-v0.15)
+## Phase 3: 1 September to 5 October (v0.11-v1.0)
 Phase three's major focus is adding usability features and improving the user experience.
 ### Themes and Epics
 _Sharing_
 * Share recipes with other users
 * Share a shopping list with other users
+* Public API for user recipes and shopping lists
 
 _Importing_
 * Automatically sort ingredients by type
