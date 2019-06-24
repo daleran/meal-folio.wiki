@@ -1,51 +1,6 @@
-## Recipe
-### Metadata
-* Tags
-* Format Version
-* Add to Meal Plan
-### Header
-* Title
-* Author
-* Total Time
-* Servings
-### Ingredients List
-* Quantity
-* Measuring System
-* Ingredient
-* Preparation
-* Category
-* Add to Shopping list
+## Mock Ups
+Below are the mockups for a ~v0.4 version of the app. The front end will run
+![ERD](https://github.com/daleran/meal-folio/blob/master/pm/MealfolioERD.svg)
 
-### Directions
-* Step By Step Directions
-* Times
-
-### Notes
-* Notes
-
-## Shopping List
-### Categories
-* Produce
-* Bakery
-* Dairy and Eggs
-* Snacks
-* Baking
-* Canned
-* Frozen
-* Butcher
-* Deli
-* Medicine
-* Alcohol
-* Drinks
-* Tools
-* Other
-
-### Items
-* Complete
-* Move up and down
-### Meal Plan
-* Meals
-* Add ingredients
-### Done
-* Clear
-* Restore
+## Entity Relationship Diagram
+This is the proposed schema and relationship between the basic data structures for the initial recipe repository.
