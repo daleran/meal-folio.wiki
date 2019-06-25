@@ -1,8 +1,8 @@
 ## Users
 
-###/users
+### /users
 
-###/users/{id}
+### /users/{id}
 
 ## Recipes
 
