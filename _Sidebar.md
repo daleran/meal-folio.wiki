@@ -6,7 +6,7 @@ _An online modifiable recipe repository and automated shopping list._
 2. [Roadmap](https://github.com/daleran/meal-folio/wiki/Roadmap)
 3. [Models](https://github.com/daleran/meal-folio/wiki/Domain-Model)
 4. [System Architecture](https://github.com/daleran/meal-folio/wiki/System-Architecture)
-5. [API Documentation}(https://github.com/daleran/meal-folio/wiki/API-Documentation)
+5. [API Documentation](https://github.com/daleran/meal-folio/wiki/API-Documentation)
 
 ## Status
 * Phase: __1__ 
